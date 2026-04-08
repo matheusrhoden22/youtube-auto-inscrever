@@ -1,0 +1,16 @@
+{
+  "name": "youtube-auto-inscrever",
+  "version": "1.0.0",
+  "description": "Inscreva-se automaticamente em canais do YouTube via API oficial",
+  "main": "inscrever-youtube.js",
+  "scripts": {
+    "start": "node inscrever-youtube.js"
+  },
+  "keywords": ["youtube", "subscribe", "automation"],
+  "author": "matheusrhoden22",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "open": "^8.4.2"
+  }
+}
