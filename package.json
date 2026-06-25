@@ -6,11 +6,16 @@
   "scripts": {
     "start": "node inscrever-youtube.js"
   },
-  "keywords": ["youtube", "subscribe", "automation"],
+  "keywords": [
+    "youtube",
+    "subscribe",
+    "automation"
+  ],
   "author": "matheusrhoden22",
   "license": "MIT",
   "dependencies": {
     "googleapis": "^144.0.0",
-    "open": "^8.4.2"
+    "open": "^8.4.2",
+    "youtube-transcript": "^1.3.0"
   }
 }
